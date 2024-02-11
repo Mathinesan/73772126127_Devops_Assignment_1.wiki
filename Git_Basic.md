@@ -42,4 +42,7 @@ pull request - A pull request is a feature in Git that allows developers to prop
 Branching & Merging Commands - The git merge command is used to merge one or more branches into the branch you have checked out. It integrates the independent lines of development created by git branch into a single branch.
 ![merge](https://github.com/Mathinesan/73772126127_Devops_Assignment_1/assets/110097015/12f1c615-e980-4ca4-acac-61e1ddb9ffe9)
 
+Branch Protection Rules & Merge Conflicts - Branch protection rules are a way to enforce certain policies and workflows on your code repository, such as requiring reviews, tests, or approvals before merging changes. They can help you maintain code quality, security, and consistency across your team. 
+
+![Branches protection rules](https://github.com/Mathinesan/73772126127_Devops_Assignment_1/assets/110097015/17a2bf4b-b5ac-44f2-8a1a-5e3b88875823)
 
